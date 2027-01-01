@@ -1,0 +1,1 @@
+class Floor(val x: Int, val y: Int)

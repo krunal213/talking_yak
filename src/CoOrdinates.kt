@@ -1,0 +1,1 @@
+class CoOrdinates(val x: Int, val y: Int, val news: Char)
